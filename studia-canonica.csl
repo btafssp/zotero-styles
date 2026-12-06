@@ -66,7 +66,7 @@
     <category field="theology"/>
     <issn>2295-3027</issn>
     <summary>Note style for Studia canonica. Small-caps surnames, official sigla, day Month year. Drafting bibliography included.</summary>
-    <updated>2026-09-29T17:00:00+00:00</updated>
+    <updated>2026-12-05T12:00:00+00:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
 
@@ -130,10 +130,6 @@
   </locale>
 
   <!-- ===== names ===== -->
-  <macro name="family-smallcaps">
-    <name-part name="family" font-variant="small-caps"/>
-  </macro>
-
   <macro name="contributors-note">
     <names variable="author">
       <name initialize-with="." and="text" delimiter=", ">
@@ -262,12 +258,6 @@
   <!-- ===== dates / imprint ===== -->
   <macro name="date-text">
     <date variable="issued" form="text"/>
-  </macro>
-
-  <macro name="year-date">
-    <date variable="issued">
-      <date-part name="year"/>
-    </date>
   </macro>
 
   <macro name="imprint-stc">
